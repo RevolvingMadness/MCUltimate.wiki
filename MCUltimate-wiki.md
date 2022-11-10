@@ -4,7 +4,7 @@ This is the main wiki page where you can find all the links to the documentation
 
 #### Progress
 
-#### What I would have and would like to get done
+#### What I have and want like to get done
 - [x] Scoreboards
 - [x] Entity NBT
 - [x] Replacing regular item/block textures
