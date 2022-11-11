@@ -8,6 +8,7 @@ This is the main wiki page where you can find all the links to the documentation
 - [x] Scoreboards
 - [x] Entity NBT
 - [x] Replacing regular item/block textures
+- [ ] Predicates
 - [ ] Minecraft Commands
   - [ ] /advancement
   - [ ] /attribute
