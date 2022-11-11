@@ -43,7 +43,7 @@ This is the main wiki page where you can find all the links to the documentation
   - [ ] On drop 
   - [ ] Custom item models
   - [x] Custom item textures
-- [ ] Custom Blocks
+- [x] Custom Blocks
   - [x] 6 Sided blocks (same texture on all 6 sides. ex Diamond Block)
-  - [ ] Custom texture on all sides (Different texture on all sides. ex Crafting Table)
+  - [x] Custom texture on all sides (Different texture on all sides. ex Crafting Table)
   - [x] Custom block, block models
